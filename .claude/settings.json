@@ -1,4 +1,7 @@
 {
+  "enabledPlugins": {
+    "ecc@ecc": false
+  },
   "extraKnownMarketplaces": {
     "ecc": {
       "source": {
@@ -6,8 +9,5 @@
         "repo": "affaan-m/ECC"
       }
     }
-  },
-  "enabledPlugins": {
-    "ecc@ecc": true
   }
 }
